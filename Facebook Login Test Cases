@@ -1,0 +1,718 @@
+{
+  "id": "696a791718f6bf4bbba7b3f3",
+  "address": null,
+  "agent": {
+    "name": null,
+    "conversationId": null
+  },
+  "badges": {
+    "attachments": 1,
+    "fogbugz": "",
+    "checkItems": 22,
+    "checkItemsChecked": 0,
+    "checkItemsEarliestDue": null,
+    "comments": 0,
+    "description": false,
+    "due": null,
+    "dueComplete": false,
+    "lastUpdatedByAi": false,
+    "start": null,
+    "externalSource": null,
+    "attachmentsByType": {
+      "trello": {
+        "board": 0,
+        "card": 0
+      }
+    },
+    "location": false,
+    "votes": 0,
+    "maliciousAttachments": 0,
+    "viewingMemberVoted": false,
+    "subscribed": false
+  },
+  "checkItemStates": [],
+  "closed": false,
+  "coordinates": null,
+  "creationMethod": null,
+  "creationMethodError": null,
+  "creationMethodLoadingStartedAt": null,
+  "dueComplete": false,
+  "dateClosed": null,
+  "dateLastActivity": "2026-01-16T20:20:11.328Z",
+  "dateCompleted": null,
+  "dateViewedByCreator": null,
+  "desc": "",
+  "descData": {
+    "emoji": {
+
+    }
+  },
+  "due": null,
+  "dueReminder": null,
+  "email": "wildrage264+357fwcqyole2g9s4rcq+35v9gokdkm0gfjyy0ab+1o1e8y3a4j@boards.trello.com",
+  "externalSource": null,
+  "faviconUrl": null,
+  "idBoard": "695034ac92933aa9939dcd92",
+  "idChecklists": [
+    "696a99cbbecca5c7d269e355",
+    "696a99d3fa9e0184648a063d"
+  ],
+  "idLabels": [],
+  "idList": "695034ac92933aa9939dcdca",
+  "idMemberCreator": "68cda6ddb072ed7fa670437a",
+  "idMembers": [],
+  "idMembersVoted": [],
+  "idOrganization": "68cda6fe2fc7c2ff303b0d7a",
+  "idShort": 2,
+  "idAttachmentCover": "696a93c1ed82cfe859eb48a4",
+  "labels": [],
+  "limits": {
+    "attachments": {
+      "perCard": {
+        "status": "ok",
+        "disableAt": 1000,
+        "warnAt": 800
+      }
+    },
+    "checklists": {
+      "perCard": {
+        "status": "ok",
+        "disableAt": 500,
+        "warnAt": 400
+      }
+    },
+    "stickers": {
+      "perCard": {
+        "status": "ok",
+        "disableAt": 70,
+        "warnAt": 56
+      }
+    }
+  },
+  "locationName": null,
+  "manualCoverAttachment": false,
+  "name": "Facebook Log In",
+  "nodeId": "ari:cloud:trello::card/workspace/68cda6fe2fc7c2ff303b0d7a/696a791718f6bf4bbba7b3f3",
+  "originalDesc": "",
+  "originalName": "",
+  "pinned": false,
+  "pos": 140737488355328,
+  "recurrenceRule": null,
+  "shortLink": "rS50mnx4",
+  "shortUrl": "https://trello.com/c/rS50mnx4",
+  "singleInstrumentationId": null,
+  "sourceEmail": null,
+  "staticMapUrl": null,
+  "start": null,
+  "subscribed": false,
+  "url": "https://trello.com/c/rS50mnx4/2-facebook-log-in",
+  "urlSource": null,
+  "urlSourceText": null,
+  "cover": {
+    "idAttachment": "696a93c1ed82cfe859eb48a4",
+    "color": null,
+    "idUploadedBackground": null,
+    "size": "normal",
+    "brightness": "dark",
+    "yPosition": 0.5,
+    "scaled": [
+      {
+        "id": "696a93c1ed82cfe859eb4aba",
+        "_id": "696a93c1ed82cfe859eb4aba",
+        "scaled": false,
+        "url": "https://trello.com/1/cards/696a791718f6bf4bbba7b3f3/attachments/696a93c1ed82cfe859eb48a4/previews/696a93c1ed82cfe859eb4aba/download/Screenshot_2025-09-21_115512.webp",
+        "bytes": 682,
+        "height": 50,
+        "width": 70
+      },
+      {
+        "id": "696a93c1ed82cfe859eb4abc",
+        "_id": "696a93c1ed82cfe859eb4abc",
+        "scaled": true,
+        "url": "https://trello.com/1/cards/696a791718f6bf4bbba7b3f3/attachments/696a93c1ed82cfe859eb48a4/previews/696a93c1ed82cfe859eb4abc/download/Screenshot_2025-09-21_115512.webp",
+        "bytes": 1984,
+        "height": 132,
+        "width": 150
+      },
+      {
+        "id": "696a93c1ed82cfe859eb4abb",
+        "_id": "696a93c1ed82cfe859eb4abb",
+        "scaled": false,
+        "url": "https://trello.com/1/cards/696a791718f6bf4bbba7b3f3/attachments/696a93c1ed82cfe859eb48a4/previews/696a93c1ed82cfe859eb4abb/download/Screenshot_2025-09-21_115512.webp",
+        "bytes": 2466,
+        "height": 150,
+        "width": 250
+      },
+      {
+        "id": "696a93c1ed82cfe859eb4abd",
+        "_id": "696a93c1ed82cfe859eb4abd",
+        "scaled": true,
+        "url": "https://trello.com/1/cards/696a791718f6bf4bbba7b3f3/attachments/696a93c1ed82cfe859eb48a4/previews/696a93c1ed82cfe859eb4abd/download/Screenshot_2025-09-21_115512.webp",
+        "bytes": 5222,
+        "height": 264,
+        "width": 300
+      },
+      {
+        "id": "696a93c1ed82cfe859eb4abe",
+        "_id": "696a93c1ed82cfe859eb4abe",
+        "scaled": true,
+        "url": "https://trello.com/1/cards/696a791718f6bf4bbba7b3f3/attachments/696a93c1ed82cfe859eb48a4/previews/696a93c1ed82cfe859eb4abe/download/Screenshot_2025-09-21_115512.webp",
+        "bytes": 9544,
+        "height": 435,
+        "width": 495
+      }
+    ],
+    "edgeColor": "#fcfcfc",
+    "idPlugin": null
+  },
+  "isTemplate": false,
+  "cardRole": null,
+  "mirrorSourceId": null,
+  "mirrorSourceNodeId": null,
+  "actions": [
+    {
+      "id": "696a99d3fa9e0184648a0644",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "card": {
+          "id": "696a791718f6bf4bbba7b3f3",
+          "name": "Facebook Log In",
+          "idShort": 2,
+          "shortLink": "rS50mnx4"
+        },
+        "checklist": {
+          "id": "696a99d3fa9e0184648a063d",
+          "name": "Invalid Scenarios"
+        },
+        "board": {
+          "id": "695034ac92933aa9939dcd92",
+          "name": "MyFirstBoard",
+          "shortLink": "ECzwQoHr"
+        }
+      },
+      "appCreator": null,
+      "type": "addChecklistToCard",
+      "date": "2026-01-16T20:04:35.407Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "696a99cbbecca5c7d269e35c",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "card": {
+          "id": "696a791718f6bf4bbba7b3f3",
+          "name": "Facebook Log In",
+          "idShort": 2,
+          "shortLink": "rS50mnx4"
+        },
+        "checklist": {
+          "id": "696a99cbbecca5c7d269e355",
+          "name": "Valid Scenarios"
+        },
+        "board": {
+          "id": "695034ac92933aa9939dcd92",
+          "name": "MyFirstBoard",
+          "shortLink": "ECzwQoHr"
+        }
+      },
+      "appCreator": null,
+      "type": "addChecklistToCard",
+      "date": "2026-01-16T20:04:27.103Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "696a93c1ed82cfe859eb4ad6",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "attachment": {
+          "id": "696a93c1ed82cfe859eb48a4",
+          "name": "Screenshot 2025-09-21 115512.png",
+          "url": "https://trello.com/1/cards/696a791718f6bf4bbba7b3f3/attachments/696a93c1ed82cfe859eb48a4/download/Screenshot_2025-09-21_115512.png",
+          "previewUrl": "https://trello.com/1/cards/696a791718f6bf4bbba7b3f3/attachments/696a93c1ed82cfe859eb48a4/previews/preview/download/Screenshot_2025-09-21_115512.webp",
+          "previewUrl2x": "https://trello.com/1/cards/696a791718f6bf4bbba7b3f3/attachments/696a93c1ed82cfe859eb48a4/previews/preview2x/download/Screenshot_2025-09-21_115512.webp"
+        },
+        "card": {
+          "id": "696a791718f6bf4bbba7b3f3",
+          "name": "Facebook Log In",
+          "idShort": 2,
+          "shortLink": "rS50mnx4"
+        },
+        "list": {
+          "id": "695034ac92933aa9939dcdca",
+          "name": "Log In"
+        },
+        "board": {
+          "id": "695034ac92933aa9939dcd92",
+          "name": "MyFirstBoard",
+          "shortLink": "ECzwQoHr"
+        }
+      },
+      "appCreator": null,
+      "type": "addAttachmentToCard",
+      "date": "2026-01-16T19:38:41.562Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "696a791718f6bf4bbba7b408",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "card": {
+          "id": "696a791718f6bf4bbba7b3f3",
+          "name": "Facebook Log In",
+          "idShort": 2,
+          "shortLink": "rS50mnx4"
+        },
+        "list": {
+          "id": "695034ac92933aa9939dcdca",
+          "name": "Log In"
+        },
+        "board": {
+          "id": "695034ac92933aa9939dcd92",
+          "name": "MyFirstBoard",
+          "shortLink": "ECzwQoHr"
+        }
+      },
+      "appCreator": null,
+      "type": "createCard",
+      "date": "2026-01-16T17:44:55.332Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    }
+  ],
+  "checklists": [
+    {
+      "id": "696a99cbbecca5c7d269e355",
+      "name": "Valid Scenarios",
+      "idBoard": "695034ac92933aa9939dcd92",
+      "idCard": "696a791718f6bf4bbba7b3f3",
+      "pos": 140737488355328,
+      "limits": {
+        "checkItems": {
+          "perChecklist": {
+            "status": "ok",
+            "disableAt": 200,
+            "warnAt": 160
+          }
+        }
+      },
+      "checkItems": [
+        {
+          "id": "696a99f5e19174b75e997124",
+          "name": "Validate login with valid credentials(email,password)",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488355328,
+          "state": "incomplete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "696a99cbbecca5c7d269e355"
+        },
+        {
+          "id": "696a9a13627dad1eef60811d",
+          "name": "Validate login with valid credentials(phone number,password)",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488371712,
+          "state": "incomplete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "696a99cbbecca5c7d269e355"
+        },
+        {
+          "id": "696a9a455588da01b1885ab0",
+          "name": "Validate \"Log In\" button redirects you to Newsfeed.",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488388096,
+          "state": "incomplete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "696a99cbbecca5c7d269e355"
+        },
+        {
+          "id": "696a9a6c405c91aadb5b093d",
+          "name": "Validate \"Create a new account\" button redirects you to \"Sign-In\" form page.",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488404480,
+          "state": "incomplete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "696a99cbbecca5c7d269e355"
+        },
+        {
+          "id": "696a9ad210b674448ec20db9",
+          "name": "Validate login with phone number without adding country code",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488420864,
+          "state": "incomplete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "696a99cbbecca5c7d269e355"
+        },
+        {
+          "id": "696a9aff02c511dc96bec443",
+          "name": "Validate that \"Forgotten Password\" redirects you to the \"Create a  new password\" page.",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488437248,
+          "state": "incomplete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "696a99cbbecca5c7d269e355"
+        },
+        {
+          "id": "696a9b239832afd09b126f59",
+          "name": "Log in with a valid password after changing your password by clicking the \"Forgotten Password\" button.",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488453632,
+          "state": "incomplete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "696a99cbbecca5c7d269e355"
+        },
+        {
+          "id": "696a9b514a5d40a184d22b85",
+          "name": "Ensure that you can see the password after entering it ,by the \"eye\" button which is located at the right edge of the field.",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488470016,
+          "state": "incomplete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "696a99cbbecca5c7d269e355"
+        },
+        {
+          "id": "696a9b5b8056ffe443baf9f9",
+          "name": "Test if you can copy-paste the password by any external source(E.g. web applications and websites).",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488486400,
+          "state": "incomplete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "696a99cbbecca5c7d269e355"
+        }
+      ],
+      "creationMethod": null
+    },
+    {
+      "id": "696a99d3fa9e0184648a063d",
+      "name": "Invalid Scenarios",
+      "idBoard": "695034ac92933aa9939dcd92",
+      "idCard": "696a791718f6bf4bbba7b3f3",
+      "pos": 140737488371712,
+      "limits": {
+        "checkItems": {
+          "perChecklist": {
+            "status": "ok",
+            "disableAt": 200,
+            "warnAt": 160
+          }
+        }
+      },
+      "checkItems": [
+        {
+          "id": "696a9b8e7c8ce0c055f509f6",
+          "name": "Validate providing invalid format email",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488355328,
+          "state": "incomplete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "696a99d3fa9e0184648a063d"
+        },
+        {
+          "id": "696a9b98df01ce8a1d77f56b",
+          "name": "Validate providing email with mistakes in the format",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488371712,
+          "state": "incomplete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "696a99d3fa9e0184648a063d"
+        },
+        {
+          "id": "696a9ba9982805ef9de0f74c",
+          "name": "Validate providing shorter phone number",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488388096,
+          "state": "incomplete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "696a99d3fa9e0184648a063d"
+        },
+        {
+          "id": "696a9bb18b83d331de7e3f84",
+          "name": "Validate providing longer phone number",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488404480,
+          "state": "incomplete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "696a99d3fa9e0184648a063d"
+        },
+        {
+          "id": "696a9bc75ebc609f0b845052",
+          "name": "Validate providing letters into phone numbers field",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488420864,
+          "state": "incomplete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "696a99d3fa9e0184648a063d"
+        },
+        {
+          "id": "696a9bd741c7cdefb87b70d7",
+          "name": "Validate providing special characters into phone number field",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488437248,
+          "state": "incomplete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "696a99d3fa9e0184648a063d"
+        },
+        {
+          "id": "696a9bf37d4586044b4c1766",
+          "name": "Validate entering password with gaps between the characters",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488453632,
+          "state": "incomplete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "696a99d3fa9e0184648a063d"
+        },
+        {
+          "id": "696a9c17504122216b9e21da",
+          "name": "Validate leaving the \"Email or phone number\" field empty.",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488338944,
+          "state": "incomplete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "696a99d3fa9e0184648a063d"
+        },
+        {
+          "id": "696a9c246aa607f8dbdafa41",
+          "name": "Validate leaving the \"Password\" field empty.",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488347136,
+          "state": "incomplete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "696a99d3fa9e0184648a063d"
+        },
+        {
+          "id": "696a9c56820cf52299afccaf",
+          "name": "Provide invalid data into  \"Email or Phone Number\" field",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488351232,
+          "state": "incomplete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "696a99d3fa9e0184648a063d"
+        },
+        {
+          "id": "696a9c82cbd078c599c47efa",
+          "name": "Provide invalid data into  \"Password\" field",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488353280,
+          "state": "incomplete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "696a99d3fa9e0184648a063d"
+        },
+        {
+          "id": "696a9d560124d497ac2e6326",
+          "name": "Ensure that log in with deactivated or blocked account is not possible",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488470016,
+          "state": "incomplete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "696a99d3fa9e0184648a063d"
+        },
+        {
+          "id": "696a9d7be0d996bdde78725b",
+          "name": "Verify that log in with old password ,which is changed ,is not possible",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488486400,
+          "state": "incomplete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "696a99d3fa9e0184648a063d"
+        }
+      ],
+      "creationMethod": null
+    }
+  ],
+  "customFieldItems": [],
+  "members": [],
+  "pluginData": []
+}
