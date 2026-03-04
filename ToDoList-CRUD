@@ -1,0 +1,4184 @@
+{
+  "id": "69374762a03bfcea28cfad66",
+  "address": null,
+  "agent": {
+    "name": null,
+    "conversationId": null
+  },
+  "badges": {
+    "attachments": 0,
+    "fogbugz": "",
+    "checkItems": 40,
+    "checkItemsChecked": 40,
+    "checkItemsEarliestDue": null,
+    "comments": 0,
+    "description": false,
+    "due": null,
+    "dueComplete": false,
+    "lastUpdatedByAi": false,
+    "start": null,
+    "externalSource": null,
+    "attachmentsByType": {
+      "trello": {
+        "board": 0,
+        "card": 0
+      }
+    },
+    "location": false,
+    "votes": 0,
+    "maliciousAttachments": 0,
+    "viewingMemberVoted": false,
+    "subscribed": false
+  },
+  "checkItemStates": [
+    {
+      "idCheckItem": "69386c730aafa4a68a0d47eb",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386c74b1a2e9b9b82a914f",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386c74185bf3ba5dd42a84",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386c758b6fe94b2b33e74d",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386c750bac0580eda54e22",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386c7646c53d12eb0c2b40",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386c76fcf184d501c11c07",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386c7704957a96be138b34",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386c78b9c597843d1c21eb",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386c790a4d0a69a6159ff6",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386dc11c4f5e7e10f480fd",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386dc2b631b5211543cb89",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386dc2d16ccb3caa53407a",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386dc47c672fa3d9a55e02",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386dc48b43ca02ff598ed6",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386dc5d30db58d6a532454",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386dc62a4c3bd20adf4bda",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386dc63cc063c6542ec992",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386dc70128acef45b2081f",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386dc74124368d2cfa2889",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386dc8f1ea14cd4a45a58c",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386e7676eb68ff2f679aa0",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386e77ae51298f126d7af6",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386e7723a35f102300d3c8",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386e78f642018cf8681e83",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386e78111f9e85c09549ef",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386e79d6ab961c6cc114cf",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386e7aa6bed273bcb8239b",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386e7be359a2d9799016e7",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386e7c2cd010881024b94d",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386e7cc07958ba62f86c46",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386e87da675f9bc0908383",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386e882a4c3bd20ae067b3",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386e881eb47c39bd19cba1",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386e89551d12c112492209",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386e8d21787ffec6ace554",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386e9055dcab6d83f0c23a",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386e91c8d8ed4ffd59ad8b",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386e93536ae1511cb0919c",
+      "state": "complete"
+    },
+    {
+      "idCheckItem": "69386e9550365c9730082e8a",
+      "state": "complete"
+    }
+  ],
+  "closed": false,
+  "coordinates": null,
+  "creationMethod": null,
+  "creationMethodError": null,
+  "creationMethodLoadingStartedAt": null,
+  "dueComplete": false,
+  "dateClosed": null,
+  "dateLastActivity": "2026-03-04T14:29:11.675Z",
+  "dateCompleted": null,
+  "dateViewedByCreator": null,
+  "desc": "",
+  "descData": {
+    "emoji": {
+
+    }
+  },
+  "due": null,
+  "dueReminder": null,
+  "email": "wildrage264+357fwcqyole2g9s4rcq+35nhifm9ymhoxd72nae+2c2m3xw2e0@boards.trello.com",
+  "externalSource": null,
+  "faviconUrl": null,
+  "idBoard": "6937471688fe94052b0ad1ef",
+  "idChecklists": [
+    "6937476bcbcdc553bfadb233",
+    "693747703808f51b4a0d4478",
+    "69386e52b7f884b0f4b9e6f2",
+    "69386e6f753ff0f8ea98a02a"
+  ],
+  "idLabels": [],
+  "idList": "6937472a9b5b4f287906b1d9",
+  "idMemberCreator": "68cda6ddb072ed7fa670437a",
+  "idMembers": [],
+  "idMembersVoted": [],
+  "idOrganization": "68cda6fe2fc7c2ff303b0d7a",
+  "idShort": 1,
+  "idAttachmentCover": null,
+  "labels": [],
+  "limits": {
+    "attachments": {
+      "perCard": {
+        "status": "ok",
+        "disableAt": 1000,
+        "warnAt": 800
+      }
+    },
+    "checklists": {
+      "perCard": {
+        "status": "ok",
+        "disableAt": 500,
+        "warnAt": 400
+      }
+    },
+    "stickers": {
+      "perCard": {
+        "status": "ok",
+        "disableAt": 70,
+        "warnAt": 56
+      }
+    }
+  },
+  "locationName": null,
+  "manualCoverAttachment": false,
+  "name": "ToDo Test Scenarios",
+  "nodeId": "ari:cloud:trello::card/workspace/68cda6fe2fc7c2ff303b0d7a/69374762a03bfcea28cfad66",
+  "originalDesc": "",
+  "originalName": "",
+  "pinned": false,
+  "pos": 140737488355328,
+  "recurrenceRule": null,
+  "shortLink": "OEktd2t6",
+  "shortUrl": "https://trello.com/c/OEktd2t6",
+  "singleInstrumentationId": null,
+  "sourceEmail": null,
+  "staticMapUrl": null,
+  "start": null,
+  "subscribed": false,
+  "url": "https://trello.com/c/OEktd2t6/1-todo-test-scenarios",
+  "urlSource": null,
+  "urlSourceText": null,
+  "cover": {
+    "idAttachment": null,
+    "color": null,
+    "idUploadedBackground": null,
+    "size": "normal",
+    "brightness": "dark",
+    "yPosition": 0.5,
+    "idPlugin": null
+  },
+  "isTemplate": false,
+  "cardRole": null,
+  "mirrorSourceId": null,
+  "mirrorSourceNodeId": null,
+  "actions": [
+    {
+      "id": "69a841b714d359afde5b93c5",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "old": {
+          "closed": true
+        },
+        "card": {
+          "closed": false,
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "list": {
+          "id": "6937472a9b5b4f287906b1d9",
+          "name": "ToDo Test Scenarios"
+        }
+      },
+      "appCreator": null,
+      "type": "updateCard",
+      "date": "2026-03-04T14:29:11.694Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69a84121a5a2ff969dcbb0db",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "old": {
+          "closed": false
+        },
+        "card": {
+          "closed": true,
+          "dateClosed": "2026-03-04T14:26:41.818Z",
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "list": {
+          "id": "6937472a9b5b4f287906b1d9",
+          "name": "ToDo Test Scenarios"
+        }
+      },
+      "appCreator": null,
+      "type": "updateCard",
+      "date": "2026-03-04T14:26:41.830Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "6938745a5f54f7847f95b892",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e6f753ff0f8ea98a02a",
+          "name": "Delete"
+        },
+        "checkItem": {
+          "id": "69386e9550365c9730082e8a",
+          "name": "Verify Deleted Tasks Do Not Reappear After Page Reload",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:11:22.133Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "6938745174ea84608e3829e8",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e6f753ff0f8ea98a02a",
+          "name": "Delete"
+        },
+        "checkItem": {
+          "id": "69386e93536ae1511cb0919c",
+          "name": "Validate Deletion of Tasks While Filters Are Applied",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:11:13.539Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "6938744fcffdc6b9203f6f28",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e6f753ff0f8ea98a02a",
+          "name": "Delete"
+        },
+        "checkItem": {
+          "id": "69386e91c8d8ed4ffd59ad8b",
+          "name": "Verify Deletion of Tasks with Long Titles or Special Characters",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:11:11.238Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "6938744b942e3b0f40d38654",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e6f753ff0f8ea98a02a",
+          "name": "Delete"
+        },
+        "checkItem": {
+          "id": "69386e9055dcab6d83f0c23a",
+          "name": "Validate Deletion Attempt During Network Interruption",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:11:07.961Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69387441be494230b774a1b7",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e6f753ff0f8ea98a02a",
+          "name": "Delete"
+        },
+        "checkItem": {
+          "id": "69386e8d21787ffec6ace554",
+          "name": "Validate Bulk Delete Confirmation Modal",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:10:57.559Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "693874209f0adc074e75df39",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e6f753ff0f8ea98a02a",
+          "name": "Delete"
+        },
+        "checkItem": {
+          "id": "69386e881eb47c39bd19cba1",
+          "name": "Verify Deletion of Tasks from Both Active and Completed Lists",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:10:24.882Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "6938741a64fb07dc33bd6610",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e6f753ff0f8ea98a02a",
+          "name": "Delete"
+        },
+        "checkItem": {
+          "id": "69386e89551d12c112492209",
+          "name": "Verify Deletion of All Tasks",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:10:18.465Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "693874112479fe5ae0136bba",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e6f753ff0f8ea98a02a",
+          "name": "Delete"
+        },
+        "checkItem": {
+          "id": "69386e882a4c3bd20ae067b3",
+          "name": "Verify Deletion of Multiple Selected Tasks",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:10:09.065Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "6938740feef7217ef2a94f02",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e6f753ff0f8ea98a02a",
+          "name": "Delete"
+        },
+        "checkItem": {
+          "id": "69386e87da675f9bc0908383",
+          "name": "Verify Deletion of a Single Task",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:10:07.653Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "6938740d7af67ff4b3c27cc0",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e52b7f884b0f4b9e6f2",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386e7c2cd010881024b94d",
+          "name": "Verify Server Error Handling During Task Update",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:10:05.764Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "6938740d171533d586cbbee4",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e52b7f884b0f4b9e6f2",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386e7cc07958ba62f86c46",
+          "name": "Validate Update Synchronization Across Multiple Devices/Sessions",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:10:05.366Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "693874031c60c134f3288630",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e52b7f884b0f4b9e6f2",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386e7be359a2d9799016e7",
+          "name": "Validate UI Transition/Animation When Toggling Status",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:09:55.539Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "693873f4dfe252c239e3a6d5",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e52b7f884b0f4b9e6f2",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386e7aa6bed273bcb8239b",
+          "name": "Verify Automatic Save During Task Editing (If Supported)",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:09:40.906Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "693873c6aa24807a4366e36c",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e52b7f884b0f4b9e6f2",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386e792e984d898030755b",
+          "name": "Verify Inline Editing Functionality for Tasks",
+          "state": "incomplete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:08:54.308Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "693873c23cc903cbe5259272",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e52b7f884b0f4b9e6f2",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386e792e984d898030755b",
+          "name": "Verify Inline Editing Functionality for Tasks",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:08:50.402Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "693873b759f08c7842ed13c0",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e52b7f884b0f4b9e6f2",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386e79d6ab961c6cc114cf",
+          "name": "Validate System Behavior When Editing Tasks with Long Text",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:08:39.637Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "693873b11027a7a48e9fe02c",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e52b7f884b0f4b9e6f2",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386e78111f9e85c09549ef",
+          "name": "Validate Error Handling When Updating Task Title to Blank",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:08:33.881Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "693873a4dc023023828a4b46",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e52b7f884b0f4b9e6f2",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386e78f642018cf8681e83",
+          "name": "Validate \"Clear Completed\" Functionality",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:08:20.178Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "693873a29eeff7efb8fc4e5a",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e52b7f884b0f4b9e6f2",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386e77ae51298f126d7af6",
+          "name": "Verify Updating Task Status from Active to Completed",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:08:18.393Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "693873a184ee7b7bb1647c29",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e52b7f884b0f4b9e6f2",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386e7723a35f102300d3c8",
+          "name": "Verify Updating Task Status from Completed to Active",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:08:17.761Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "6938739f023c19779a07a9fa",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e52b7f884b0f4b9e6f2",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386e7676eb68ff2f679aa0",
+          "name": "Verify Editing and Saving of Task Title",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:08:15.121Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "6938738725edc4e117e8c6b4",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "693747703808f51b4a0d4478",
+          "name": "Read"
+        },
+        "checkItem": {
+          "id": "69386dc8f1ea14cd4a45a58c",
+          "name": "Verify Correct Display of Tasks Across Different Device Viewports",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:07:51.632Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "6938737f44a501bb40b91243",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "693747703808f51b4a0d4478",
+          "name": "Read"
+        },
+        "checkItem": {
+          "id": "69386dc74124368d2cfa2889",
+          "name": "Validate Accessibility Compliance for Task List (Screen Readers, ARIA Labels)",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:07:43.343Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "6938737a1554c0687705f62f",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "693747703808f51b4a0d4478",
+          "name": "Read"
+        },
+        "checkItem": {
+          "id": "69386dc70128acef45b2081f",
+          "name": "Verify Hidden Tasks Do Not Appear When Filters Are Applied",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:07:38.188Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "6938737376c19eb63b682630",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "693747703808f51b4a0d4478",
+          "name": "Read"
+        },
+        "checkItem": {
+          "id": "69386dc63cc063c6542ec992",
+          "name": "Verify Real-Time Synchronization of Tasks Across Multiple Tabs/Windows",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:07:31.261Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "6938735ae0e32ed8adbc13e0",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "693747703808f51b4a0d4478",
+          "name": "Read"
+        },
+        "checkItem": {
+          "id": "69386dc62a4c3bd20adf4bda",
+          "name": "Validate Task Count Indicator (Active, Completed, Total)",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:07:06.057Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "693871d1c3a89348db932be0",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "693747703808f51b4a0d4478",
+          "name": "Read"
+        },
+        "checkItem": {
+          "id": "69386dc5d30db58d6a532454",
+          "name": "Verify Pagination or Infinite Scroll for Large Task Lists",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:00:33.861Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "693871c8a6c53da0e7421588",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "693747703808f51b4a0d4478",
+          "name": "Read"
+        },
+        "checkItem": {
+          "id": "69386dc48b43ca02ff598ed6",
+          "name": "Verify Persistence of Tasks After Page Reload",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T19:00:24.349Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "693871ac325fef5aca47b977",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "693747703808f51b4a0d4478",
+          "name": "Read"
+        },
+        "checkItem": {
+          "id": "69386dc47c672fa3d9a55e02",
+          "name": "Verify Sorting Behavior Across the Task List",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:59:56.988Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "6938718badeeb49660116e6e",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "693747703808f51b4a0d4478",
+          "name": "Read"
+        },
+        "checkItem": {
+          "id": "69386dc2d16ccb3caa53407a",
+          "name": "Verify Display of Completed Tasks in the Completed Filter View",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:59:23.821Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "6938718a5edeff855a74fafa",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "693747703808f51b4a0d4478",
+          "name": "Read"
+        },
+        "checkItem": {
+          "id": "69386dc2b631b5211543cb89",
+          "name": "Verify Display of Active Tasks in the Active Filter View",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:59:22.126Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "693871639f9e31d1c1c78da6",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "693747703808f51b4a0d4478",
+          "name": "Read"
+        },
+        "checkItem": {
+          "id": "69386dc11c4f5e7e10f480fd",
+          "name": "Verify Loading and Display of All Existing Tasks",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:58:43.577Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "6938713a53050f21da74d398",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937476bcbcdc553bfadb233",
+          "name": "Create"
+        },
+        "checkItem": {
+          "id": "69386c78b9c597843d1c21eb",
+          "name": "Verify Auto-Trim of Excess Spaces During Task Creation",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:58:02.703Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "6938711a1207029d0b3b3a8b",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937476bcbcdc553bfadb233",
+          "name": "Create"
+        },
+        "checkItem": {
+          "id": "69386c790a4d0a69a6159ff6",
+          "name": "Verify Task Creation with Mixed Language Characters",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:57:30.663Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "693870bbf873ffd7a3dc7b82",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937476bcbcdc553bfadb233",
+          "name": "Create"
+        },
+        "checkItem": {
+          "id": "69386c7704957a96be138b34",
+          "name": "Verify Task Creation Using Keyboard Shortcuts (e.g., Enter Key)",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:55:55.250Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "693870a28a7abe7d68c89c97",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937476bcbcdc553bfadb233",
+          "name": "Create"
+        },
+        "checkItem": {
+          "id": "69386c76fcf184d501c11c07",
+          "name": "Validate Task Creation with Leading or Trailing Spaces",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:55:30.569Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "693870450875ad6c8fde568b",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937476bcbcdc553bfadb233",
+          "name": "Create"
+        },
+        "checkItem": {
+          "id": "69386c7646c53d12eb0c2b40",
+          "name": "Verify Support for Special Characters and Emojis in Task Creation",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:53:57.338Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "6938700d5da22538daa2f8fd",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937476bcbcdc553bfadb233",
+          "name": "Create"
+        },
+        "checkItem": {
+          "id": "69386c750bac0580eda54e22",
+          "name": "Validate Input Validation When Creating a Blank Task",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:53:01.850Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69386fc966fc93b365cd867c",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937476bcbcdc553bfadb233",
+          "name": "Create"
+        },
+        "checkItem": {
+          "id": "69386c758b6fe94b2b33e74d",
+          "name": "Validate Task Creation at Maximum Allowed Title Length",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:51:53.573Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69386f7bcca550fd9c6f9bb9",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937476bcbcdc553bfadb233",
+          "name": "Create"
+        },
+        "checkItem": {
+          "id": "69386c74185bf3ba5dd42a84",
+          "name": "Validate System Behavior When Creating Tasks in Rapid Succession",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:50:35.982Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69386f4a221b2a1de8cd3200",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937476bcbcdc553bfadb233",
+          "name": "Create"
+        },
+        "checkItem": {
+          "id": "69386c74b1a2e9b9b82a914f",
+          "name": "Verify Creation of Multiple Consecutive Tasks",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:49:46.771Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69386f3897980ec8a361d468",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937476bcbcdc553bfadb233",
+          "name": "Create"
+        },
+        "checkItem": {
+          "id": "69386c730aafa4a68a0d47eb",
+          "name": "Verify Creation of a New Task",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:49:28.053Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69386e6f753ff0f8ea98a04b",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e6f753ff0f8ea98a02a",
+          "name": "Delete"
+        },
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        }
+      },
+      "appCreator": null,
+      "type": "addChecklistToCard",
+      "date": "2025-12-09T18:46:07.349Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69386e6555ff2dcbb3a1c8bf",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "checklist": {
+          "id": "6937477b49fec2a919335400",
+          "name": "Delete"
+        }
+      },
+      "appCreator": null,
+      "type": "removeChecklistFromCard",
+      "date": "2025-12-09T18:45:57.256Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69386e52b7f884b0f4b9e72d",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "69386e52b7f884b0f4b9e6f2",
+          "name": "Update"
+        },
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        }
+      },
+      "appCreator": null,
+      "type": "addChecklistToCard",
+      "date": "2025-12-09T18:45:38.537Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69386e411b96fb91e95c4b77",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "checklist": {
+          "id": "6937477595091810c5ce7be3",
+          "name": "Update"
+        }
+      },
+      "appCreator": null,
+      "type": "removeChecklistFromCard",
+      "date": "2025-12-09T18:45:21.933Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69386e3fc1779354a513f91b",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937477595091810c5ce7be3",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386dd659c85d4d4c62b679",
+          "name": "Validate Update Synchronization Across Multiple Devices/Sessions",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:45:19.270Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69386e3ef8e85afa85fe762e",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937477595091810c5ce7be3",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386dd50ee5f3374d32c6e2",
+          "name": "Verify Server Error Handling During Task Update",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:45:18.845Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69386e3db1948bf23eadc122",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937477595091810c5ce7be3",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386dd5f9e661b78bc898b6",
+          "name": "Validate UI Transition/Animation When Toggling Status",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:45:17.466Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69386e3ded7b61a5d2473991",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937477595091810c5ce7be3",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386dd44f6b1aa7bf83721b",
+          "name": "Verify Error Messaging for Invalid Updates (Too Long, Forbidden Characters)",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:45:17.089Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69386e3c4e30b13fb1a09da7",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937477595091810c5ce7be3",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386dd39833bc5b23849a07",
+          "name": "Verify Automatic Save During Task Editing (If Supported)",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:45:16.168Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69386e3b91bcb9a91d82dc82",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937477595091810c5ce7be3",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386dd2a61bee1b24ff5141",
+          "name": "Verify Inline Editing Functionality for Tasks",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:45:15.128Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69386e3845c0f876c0dcb22a",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937477595091810c5ce7be3",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386dd3e14515de292796b7",
+          "name": "Validate Cancel Edit Action Restores Original Value",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:45:12.420Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69386e379d62ceedd282ca88",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937477595091810c5ce7be3",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386dd248b4be50e86e4d57",
+          "name": "Validate System Behavior When Editing Tasks with Long Text",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:45:11.835Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69386e37710372db4c9a3854",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937477595091810c5ce7be3",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386dd155e9c9c0f5ea768e",
+          "name": "Validate Error Handling When Updating Task Title to Blank",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:45:11.462Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69386e36b42be6ed3cc26186",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937477595091810c5ce7be3",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386dd0cc12a10fa0765245",
+          "name": "Validate \"Clear Completed\" Functionality",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:45:10.916Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69386e35f2fa121449f92210",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937477595091810c5ce7be3",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386dd0ec53a34e2fad425e",
+          "name": "Verify Updating Task Status from Completed to Active",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:45:09.761Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69386e335a34f06a8030bf85",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        },
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937477595091810c5ce7be3",
+          "name": "Update"
+        },
+        "checkItem": {
+          "id": "69386dcf06a276ae94667e99",
+          "name": "Verify Updating Task Status from Active to Completed",
+          "state": "complete",
+          "textData": {
+            "emoji": {
+
+            }
+          }
+        }
+      },
+      "appCreator": null,
+      "type": "updateCheckItemStateOnCard",
+      "date": "2025-12-09T18:45:07.391Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "6937477b49fec2a919335407",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937477b49fec2a919335400",
+          "name": "Delete"
+        },
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        }
+      },
+      "appCreator": null,
+      "type": "addChecklistToCard",
+      "date": "2025-12-08T21:47:39.727Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "6937477595091810c5ce7bea",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937477595091810c5ce7be3",
+          "name": "Update"
+        },
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        }
+      },
+      "appCreator": null,
+      "type": "addChecklistToCard",
+      "date": "2025-12-08T21:47:33.686Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "693747703808f51b4a0d447f",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "693747703808f51b4a0d4478",
+          "name": "Read"
+        },
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        }
+      },
+      "appCreator": null,
+      "type": "addChecklistToCard",
+      "date": "2025-12-08T21:47:28.662Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "6937476bcbcdc553bfadb23a",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "checklist": {
+          "id": "6937476bcbcdc553bfadb233",
+          "name": "Create"
+        },
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        }
+      },
+      "appCreator": null,
+      "type": "addChecklistToCard",
+      "date": "2025-12-08T21:47:23.326Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    },
+    {
+      "id": "69374762a03bfcea28cfad79",
+      "idMemberCreator": "68cda6ddb072ed7fa670437a",
+      "data": {
+        "card": {
+          "id": "69374762a03bfcea28cfad66",
+          "name": "ToDo Test Scenarios",
+          "idShort": 1,
+          "shortLink": "OEktd2t6"
+        },
+        "list": {
+          "id": "6937472a9b5b4f287906b1d9",
+          "name": "ToDo Test Scenarios"
+        },
+        "board": {
+          "id": "6937471688fe94052b0ad1ef",
+          "name": "ToDo List",
+          "shortLink": "DxRU3oFd"
+        }
+      },
+      "appCreator": null,
+      "type": "createCard",
+      "date": "2025-12-08T21:47:14.642Z",
+      "limits": null,
+      "memberCreator": {
+        "id": "68cda6ddb072ed7fa670437a",
+        "activityBlocked": false,
+        "avatarHash": "b17dff013d85502066f26562457da7ee",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/68cda6ddb072ed7fa670437a/b17dff013d85502066f26562457da7ee",
+        "fullName": "Serkan",
+        "idMemberReferrer": null,
+        "initials": "S",
+        "nonPublic": {
+          "fullName": "Serkan",
+          "initials": "S",
+          "avatarHash": null
+        },
+        "nonPublicAvailable": true,
+        "username": "wildrage264"
+      }
+    }
+  ],
+  "checklists": [
+    {
+      "id": "6937476bcbcdc553bfadb233",
+      "name": "Create",
+      "idBoard": "6937471688fe94052b0ad1ef",
+      "idCard": "69374762a03bfcea28cfad66",
+      "pos": 140737488355328,
+      "limits": {
+        "checkItems": {
+          "perChecklist": {
+            "status": "ok",
+            "disableAt": 200,
+            "warnAt": 160
+          }
+        }
+      },
+      "checkItems": [
+        {
+          "id": "69386c730aafa4a68a0d47eb",
+          "name": "Verify Creation of a New Task",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488355328,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "6937476bcbcdc553bfadb233"
+        },
+        {
+          "id": "69386c74b1a2e9b9b82a914f",
+          "name": "Verify Creation of Multiple Consecutive Tasks",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488371712,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "6937476bcbcdc553bfadb233"
+        },
+        {
+          "id": "69386c74185bf3ba5dd42a84",
+          "name": "Validate System Behavior When Creating Tasks in Rapid Succession",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488388096,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "6937476bcbcdc553bfadb233"
+        },
+        {
+          "id": "69386c758b6fe94b2b33e74d",
+          "name": "Validate Task Creation at Maximum Allowed Title Length",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488404480,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "6937476bcbcdc553bfadb233"
+        },
+        {
+          "id": "69386c750bac0580eda54e22",
+          "name": "Validate Input Validation When Creating a Blank Task",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488420864,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "6937476bcbcdc553bfadb233"
+        },
+        {
+          "id": "69386c7646c53d12eb0c2b40",
+          "name": "Verify Support for Special Characters and Emojis in Task Creation",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488437248,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "6937476bcbcdc553bfadb233"
+        },
+        {
+          "id": "69386c76fcf184d501c11c07",
+          "name": "Validate Task Creation with Leading or Trailing Spaces",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488453632,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "6937476bcbcdc553bfadb233"
+        },
+        {
+          "id": "69386c7704957a96be138b34",
+          "name": "Verify Task Creation Using Keyboard Shortcuts (e.g., Enter Key)",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488470016,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "6937476bcbcdc553bfadb233"
+        },
+        {
+          "id": "69386c78b9c597843d1c21eb",
+          "name": "Verify Auto-Trim of Excess Spaces During Task Creation",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488486400,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "6937476bcbcdc553bfadb233"
+        },
+        {
+          "id": "69386c790a4d0a69a6159ff6",
+          "name": "Verify Task Creation with Mixed Language Characters",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488519168,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "6937476bcbcdc553bfadb233"
+        }
+      ],
+      "creationMethod": null
+    },
+    {
+      "id": "693747703808f51b4a0d4478",
+      "name": "Read",
+      "idBoard": "6937471688fe94052b0ad1ef",
+      "idCard": "69374762a03bfcea28cfad66",
+      "pos": 140737488371712,
+      "limits": {
+        "checkItems": {
+          "perChecklist": {
+            "status": "ok",
+            "disableAt": 200,
+            "warnAt": 160
+          }
+        }
+      },
+      "checkItems": [
+        {
+          "id": "69386dc11c4f5e7e10f480fd",
+          "name": "Verify Loading and Display of All Existing Tasks",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488355328,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "693747703808f51b4a0d4478"
+        },
+        {
+          "id": "69386dc2b631b5211543cb89",
+          "name": "Verify Display of Active Tasks in the Active Filter View",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488371712,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "693747703808f51b4a0d4478"
+        },
+        {
+          "id": "69386dc2d16ccb3caa53407a",
+          "name": "Verify Display of Completed Tasks in the Completed Filter View",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488388096,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "693747703808f51b4a0d4478"
+        },
+        {
+          "id": "69386dc47c672fa3d9a55e02",
+          "name": "Verify Sorting Behavior Across the Task List",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488420864,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "693747703808f51b4a0d4478"
+        },
+        {
+          "id": "69386dc48b43ca02ff598ed6",
+          "name": "Verify Persistence of Tasks After Page Reload",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488437248,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "693747703808f51b4a0d4478"
+        },
+        {
+          "id": "69386dc5d30db58d6a532454",
+          "name": "Verify Pagination or Infinite Scroll for Large Task Lists",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488453632,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "693747703808f51b4a0d4478"
+        },
+        {
+          "id": "69386dc62a4c3bd20adf4bda",
+          "name": "Validate Task Count Indicator (Active, Completed, Total)",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488470016,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "693747703808f51b4a0d4478"
+        },
+        {
+          "id": "69386dc63cc063c6542ec992",
+          "name": "Verify Real-Time Synchronization of Tasks Across Multiple Tabs/Windows",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488486400,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "693747703808f51b4a0d4478"
+        },
+        {
+          "id": "69386dc70128acef45b2081f",
+          "name": "Verify Hidden Tasks Do Not Appear When Filters Are Applied",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488502784,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "693747703808f51b4a0d4478"
+        },
+        {
+          "id": "69386dc74124368d2cfa2889",
+          "name": "Validate Accessibility Compliance for Task List (Screen Readers, ARIA Labels)",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488519168,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "693747703808f51b4a0d4478"
+        },
+        {
+          "id": "69386dc8f1ea14cd4a45a58c",
+          "name": "Verify Correct Display of Tasks Across Different Device Viewports",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488535552,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "693747703808f51b4a0d4478"
+        }
+      ],
+      "creationMethod": null
+    },
+    {
+      "id": "69386e52b7f884b0f4b9e6f2",
+      "name": "Update",
+      "idBoard": "6937471688fe94052b0ad1ef",
+      "idCard": "69374762a03bfcea28cfad66",
+      "pos": 140737488420864,
+      "limits": {
+        "checkItems": {
+          "perChecklist": {
+            "status": "ok",
+            "disableAt": 200,
+            "warnAt": 160
+          }
+        }
+      },
+      "checkItems": [
+        {
+          "id": "69386e7676eb68ff2f679aa0",
+          "name": "Verify Editing and Saving of Task Title",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488355328,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "69386e52b7f884b0f4b9e6f2"
+        },
+        {
+          "id": "69386e77ae51298f126d7af6",
+          "name": "Verify Updating Task Status from Active to Completed",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488371712,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "69386e52b7f884b0f4b9e6f2"
+        },
+        {
+          "id": "69386e7723a35f102300d3c8",
+          "name": "Verify Updating Task Status from Completed to Active",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488388096,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "69386e52b7f884b0f4b9e6f2"
+        },
+        {
+          "id": "69386e78f642018cf8681e83",
+          "name": "Validate \"Clear Completed\" Functionality",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488404480,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "69386e52b7f884b0f4b9e6f2"
+        },
+        {
+          "id": "69386e78111f9e85c09549ef",
+          "name": "Validate Error Handling When Updating Task Title to Blank",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488420864,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "69386e52b7f884b0f4b9e6f2"
+        },
+        {
+          "id": "69386e79d6ab961c6cc114cf",
+          "name": "Validate System Behavior When Editing Tasks with Long Text",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488437248,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "69386e52b7f884b0f4b9e6f2"
+        },
+        {
+          "id": "69386e7aa6bed273bcb8239b",
+          "name": "Verify Automatic Save During Task Editing (If Supported)",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488486400,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "69386e52b7f884b0f4b9e6f2"
+        },
+        {
+          "id": "69386e7be359a2d9799016e7",
+          "name": "Validate UI Transition/Animation When Toggling Status",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488519168,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "69386e52b7f884b0f4b9e6f2"
+        },
+        {
+          "id": "69386e7c2cd010881024b94d",
+          "name": "Verify Server Error Handling During Task Update",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488535552,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "69386e52b7f884b0f4b9e6f2"
+        },
+        {
+          "id": "69386e7cc07958ba62f86c46",
+          "name": "Validate Update Synchronization Across Multiple Devices/Sessions",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488551936,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "69386e52b7f884b0f4b9e6f2"
+        }
+      ],
+      "creationMethod": null
+    },
+    {
+      "id": "69386e6f753ff0f8ea98a02a",
+      "name": "Delete",
+      "idBoard": "6937471688fe94052b0ad1ef",
+      "idCard": "69374762a03bfcea28cfad66",
+      "pos": 140737488437248,
+      "limits": {
+        "checkItems": {
+          "perChecklist": {
+            "status": "ok",
+            "disableAt": 200,
+            "warnAt": 160
+          }
+        }
+      },
+      "checkItems": [
+        {
+          "id": "69386e87da675f9bc0908383",
+          "name": "Verify Deletion of a Single Task",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488355328,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "69386e6f753ff0f8ea98a02a"
+        },
+        {
+          "id": "69386e882a4c3bd20ae067b3",
+          "name": "Verify Deletion of Multiple Selected Tasks",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488371712,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "69386e6f753ff0f8ea98a02a"
+        },
+        {
+          "id": "69386e881eb47c39bd19cba1",
+          "name": "Verify Deletion of Tasks from Both Active and Completed Lists",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488388096,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "69386e6f753ff0f8ea98a02a"
+        },
+        {
+          "id": "69386e89551d12c112492209",
+          "name": "Verify Deletion of All Tasks",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488404480,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "69386e6f753ff0f8ea98a02a"
+        },
+        {
+          "id": "69386e8d21787ffec6ace554",
+          "name": "Validate Bulk Delete Confirmation Modal",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488470016,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "69386e6f753ff0f8ea98a02a"
+        },
+        {
+          "id": "69386e9055dcab6d83f0c23a",
+          "name": "Validate Deletion Attempt During Network Interruption",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488502784,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "69386e6f753ff0f8ea98a02a"
+        },
+        {
+          "id": "69386e91c8d8ed4ffd59ad8b",
+          "name": "Verify Deletion of Tasks with Long Titles or Special Characters",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488519168,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "69386e6f753ff0f8ea98a02a"
+        },
+        {
+          "id": "69386e93536ae1511cb0919c",
+          "name": "Validate Deletion of Tasks While Filters Are Applied",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488535552,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "69386e6f753ff0f8ea98a02a"
+        },
+        {
+          "id": "69386e9550365c9730082e8a",
+          "name": "Verify Deleted Tasks Do Not Reappear After Page Reload",
+          "nameData": {
+            "emoji": {
+
+            }
+          },
+          "pos": 140737488551936,
+          "state": "complete",
+          "due": null,
+          "dueReminder": null,
+          "idMember": null,
+          "idChecklist": "69386e6f753ff0f8ea98a02a"
+        }
+      ],
+      "creationMethod": null
+    }
+  ],
+  "customFieldItems": [],
+  "members": [],
+  "pluginData": []
+}
