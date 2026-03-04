@@ -1,0 +1,1443 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<project>
+    <projectId>10034</projectId>
+    <projectKey>ATP</projectKey>
+    <exportDate>2026-02-04 20:41:29 UTC</exportDate>
+    <folders>
+        <folder fullPath="Login/Invalid Login Scenarios" index="1"/>
+        <folder fullPath="Login/Valid Login Scenarios" index="0"/>
+        <folder fullPath="Passenger Details/Invalid Passanger Details" index="1"/>
+        <folder fullPath="Passenger Details/Valid Passanger Details" index="0"/>
+        <folder fullPath="Payment Details/Invalid Payment Details" index="1"/>
+        <folder fullPath="Payment Details/Valid Payment Details" index="0"/>
+        <folder fullPath="Select Flight/Invalid Select Flight Scenarios" index="1"/>
+        <folder fullPath="Select Flight/Valid Select Flight Scenarios" index="0"/>
+    </folders>
+    <testCases>
+        <testCase id="293954569" key="ATP-T1">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 19:54:52 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Login/Valid Login Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate login with valid credentials.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293954570" key="ATP-T2">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 19:54:52 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Login/Valid Login Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate filled "Remember Me" checkbox saves the login data for future login attempts.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293954572" key="ATP-T3">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 19:54:52 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Login/Valid Login Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate that "Sign in" button redirects you to "Select Flight" page.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293954573" key="ATP-T4">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 19:54:52 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Login/Valid Login Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Ensure that "Register" button redirects you to registration form page.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293955543" key="ATP-T5">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 20:03:22 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Login/Invalid Login Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate providing incorrect "User Name" data.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293955544" key="ATP-T6">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 20:03:22 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Login/Invalid Login Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate providing incorrect "Password" data.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293955545" key="ATP-T7">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 20:03:22 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Login/Invalid Login Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate leaving the "User Name" field empty.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293955546" key="ATP-T8">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 20:03:22 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Login/Invalid Login Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate leaving the "Password" field empty.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293960440" key="ATP-T10">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 20:47:28 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Select Flight/Valid Select Flight Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate booking a return type trip.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293960441" key="ATP-T11">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 20:47:28 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Select Flight/Valid Select Flight Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate booking a one-way type trip.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293960442" key="ATP-T12">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 20:47:28 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Select Flight/Valid Select Flight Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate booking a return trip ,in which the departure date is same as the returning date.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293960443" key="ATP-T13">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 20:47:28 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Select Flight/Valid Select Flight Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate booking a one-way trip with today's date.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293960444" key="ATP-T14">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 20:47:28 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Select Flight/Valid Select Flight Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate that the default value for "Trip type" is "Return".]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293962714" key="ATP-T15">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 20:59:28 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Select Flight/Invalid Select Flight Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate leaving the "From" field to it's default "Origin" value.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293962715" key="ATP-T16">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 20:59:28 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Select Flight/Invalid Select Flight Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate leaving the "To" field to it's default "Destination" value.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293962716" key="ATP-T17">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 20:59:28 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Select Flight/Invalid Select Flight Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate providing the same "From" and "To" values.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293962717" key="ATP-T18">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 20:59:28 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Select Flight/Invalid Select Flight Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate providing a departure date in the past.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293962718" key="ATP-T19">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 20:59:28 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Select Flight/Invalid Select Flight Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate providing a returning date in the past.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293962719" key="ATP-T20">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 20:59:28 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Select Flight/Invalid Select Flight Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate providing a return date ,which is before the departure date.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293962720" key="ATP-T21">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 20:59:28 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Select Flight/Invalid Select Flight Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate providing a departure date,which is not existing in the calendar.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293962721" key="ATP-T22">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 20:59:28 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Select Flight/Invalid Select Flight Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate providing a returning date,which is not existing in the calendar.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293962722" key="ATP-T23">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 20:59:28 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Select Flight/Invalid Select Flight Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate that "Returning" field dissapears when one-way trip is chosen.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293962723" key="ATP-T24">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 20:59:28 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Select Flight/Invalid Select Flight Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate error messages when leaving the fields not filled.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293962724" key="ATP-T25">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 20:59:28 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Select Flight/Invalid Select Flight Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate providing a return date far in the future.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293962726" key="ATP-T26">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 21:00:04 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Select Flight/Valid Select Flight Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate Select Flight on Responsive version]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[Normal]]></priority>
+            <status><![CDATA[Draft]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="293962729" key="ATP-T27">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-25 21:01:16 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Select Flight/Invalid Select Flight Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate trying to book multiple flights at the same time.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[Normal]]></priority>
+            <status><![CDATA[Draft]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294329293" key="ATP-T28">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 07:33:19 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Login/Invalid Login Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate login with "Remember me" button checked ,doesn't require filling login form in the future.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294329294" key="ATP-T29">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 07:33:19 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Login/Invalid Login Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Ensure that "Continue" button does not give you permission to continue booking ,without filling all the required fields.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294330210" key="ATP-T30">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 07:41:07 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Select Flight/Valid Select Flight Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate that "Sign off (agileway)" button redirects you back to the login page.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294330485" key="ATP-T31">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 07:46:29 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Passenger Details/Valid Passanger Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate providing correct first name in "First name" field.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294330486" key="ATP-T32">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 07:46:29 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Passenger Details/Valid Passanger Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate providing correct last name in "Last name" field.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294330487" key="ATP-T33">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 07:46:29 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Passenger Details/Valid Passanger Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate "Next" button leads to "Pay by Credit Card" page.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294330488" key="ATP-T34">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 07:46:29 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Passenger Details/Valid Passanger Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate that " Sign off (agileway)" button redirects you back to login page.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294330626" key="ATP-T35">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 07:49:03 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Passenger Details/Invalid Passanger Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate leaving the "First name" field empty.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294330627" key="ATP-T36">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 07:49:03 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Passenger Details/Invalid Passanger Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate leaving the "Last name" field empty.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294330628" key="ATP-T37">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 07:49:03 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Passenger Details/Invalid Passanger Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate providing incorrect data into "First name" and "Last name" field.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294330629" key="ATP-T38">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 07:49:03 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Passenger Details/Invalid Passanger Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate providing numbers and special characters into "First name" and "Last name" field.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294330821" key="ATP-T39">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 07:52:51 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Payment Details/Valid Payment Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate payment by Visa card.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294330822" key="ATP-T40">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 07:52:51 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Payment Details/Valid Payment Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate payment by Master card.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294330823" key="ATP-T41">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 07:52:51 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Payment Details/Valid Payment Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate "Pay now" button visualize the booked ticket details.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294332534" key="ATP-T48">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 07:55:19 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Payment Details/Valid Payment Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate "Sign off (agileway)" button redirects you to login page.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294340716" key="ATP-T49">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 08:10:31 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Payment Details/Invalid Payment Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate providing invalid data into  "Card holder's name" field.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294340717" key="ATP-T50">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 08:10:31 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Payment Details/Invalid Payment Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate providing invalid data into  "Card number" field.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294340718" key="ATP-T51">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 08:10:31 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Payment Details/Invalid Payment Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate booking with expiry date in the past.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294340719" key="ATP-T52">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 08:10:31 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Payment Details/Invalid Payment Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate providing numbers and special characters into "Card holder's name" field.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294340720" key="ATP-T53">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 08:10:31 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Payment Details/Invalid Payment Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate providing letters and special characters into "Card number" field.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294340721" key="ATP-T54">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 08:10:31 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Payment Details/Invalid Payment Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Verify providing less numbers into "Card number" field.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294340722" key="ATP-T55">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 08:10:31 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Payment Details/Invalid Payment Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Verify providing more than neccessery numbers into "Card number" fields.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294340723" key="ATP-T56">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 08:10:31 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Payment Details/Invalid Payment Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Ensure trying to pay with unfilled fileds, displays error message.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294340724" key="ATP-T57">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 08:10:31 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Payment Details/Invalid Payment Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Verify "Pay now' button does not let you book a flight without filling all the required fields.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294342302" key="ATP-T58">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 08:16:44 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Payment Details/Invalid Payment Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Verify leaving the "Card holder's name" field empty.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294342303" key="ATP-T59">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 08:16:44 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Payment Details/Invalid Payment Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Verify leaving the "Card number" field empty.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294343218" key="ATP-T60">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 08:19:02 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Payment Details/Invalid Payment Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate providing Visa card info ,but selecting Master card type.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294343278" key="ATP-T61">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 08:19:51 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Payment Details/Invalid Payment Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate providing spaces between the digits in the "Card number" field.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294343361" key="ATP-T62">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 08:21:03 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Payment Details/Invalid Payment Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Verify booking with blocked or expired card]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294345733" key="ATP-T63">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 08:33:21 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Payment Details/Valid Payment Details]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Validate that user can go back to "Select Flight" page ,after successfully booking a flight.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[Normal]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+        <testCase id="294377424" key="ATP-T64">
+            <attachments/>
+            <confluencePageLinks/>
+            <createdBy>SecondTest</createdBy>
+            <createdOn>2026-01-26 11:26:56 UTC</createdOn>
+            <customFields/>
+            <folder><![CDATA[Login/Invalid Login Scenarios]]></folder>
+            <issues/>
+            <labels/>
+            <name><![CDATA[Ensure that not checking the "Remember Me" button,won't save your data for future entries.]]></name>
+            <owner>712020:28456be4-8f68-4f6c-a14d-635a350cc15e</owner>
+            <priority><![CDATA[High]]></priority>
+            <status><![CDATA[Approved]]></status>
+            <parameters/>
+            <testDataWrapper/>
+            <testScript type="steps">
+                <steps>
+                    <step index="0">
+                        <customFields/>
+                        <description><![CDATA[]]></description>
+                        <expectedResult><![CDATA[]]></expectedResult>
+                    </step>
+                </steps>
+            </testScript>
+        </testCase>
+    </testCases>
+</project>
